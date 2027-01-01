@@ -1,0 +1,6 @@
+{
+  "name": "Nusantara Konstruksi",
+  "description": "Kontraktor umum, rekayasa sipil, dan konstruksi gedung komersial serta industri terpercaya di Indonesia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
